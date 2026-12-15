@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "كوب قهوة سيراميك",
+    "category": "المنزل والمكتب",
+    "priceHalalas": 1999
+  },
+  {
+    "id": 2,
+    "name": "علكة نعناع",
+    "category": "الأغذية والمشروبات",
+    "priceHalalas": 100
+  },
+  {
+    "id": 3,
+    "name": "شاشة تلفزيون ذكية ٥٥ بوصة",
+    "category": "الإلكترونيات",
+    "priceHalalas": 149900
+  },
+  {
+    "id": 4,
+    "name": "سماعة Sony WH-1000XM5",
+    "category": "الإلكترونيات",
+    "priceHalalas": 109900
+  },
+  {
+    "id": 5,
+    "name": "ماوس Logitech MX Master 3S",
+    "category": "الإلكترونيات",
+    "priceHalalas": 39900
+  },
+  {
+    "id": 6,
+    "name": "دفتر ملاحظات A5",
+    "category": "المنزل والمكتب",
+    "priceHalalas": 1250
+  },
+  {
+    "id": 7,
+    "name": "عبوة تمر سكري ١ كجم",
+    "category": "الأغذية والمشروبات",
+    "priceHalalas": 4500
+  },
+  {
+    "id": 8,
+    "name": "زجاجة مياه ٠٫٥ لتر",
+    "category": "الأغذية والمشروبات",
+    "priceHalalas": 150
+  },
+  {
+    "id": 9,
+    "name": "عطر عود ملكي ١٠٠ مل",
+    "category": "الأزياء والعناية",
+    "priceHalalas": 24950
+  },
+  {
+    "id": 10,
+    "name": "حقيبة ظهر للسفر",
+    "category": "الأزياء والعناية",
+    "priceHalalas": 15900
+  },
+  {
+    "id": 11,
+    "name": "كابل شحن USB-C",
+    "category": "الإلكترونيات",
+    "priceHalalas": 3299
+  },
+  {
+    "id": 12,
+    "name": "حذاء رياضي للجري",
+    "category": "الأزياء والعناية",
+    "priceHalalas": 29900
+  }
+]
