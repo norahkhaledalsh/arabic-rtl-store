@@ -5,8 +5,11 @@ import { normalizeArabic } from './lib/arabic'
 
 function App() {
     const [query, setQuery] = useState('')
+    const [category, setCategory] = useState('') // النص الفارغ = كل الفئات
     
-    const visible = products.filter(p => normalizeArabic(p.name).includes(normalizeArabic(query)))
+    const categories = [...new Set(products.map(p => p.category))]
+
+    const visible = products.filter(p => (category === '' || p.category === category) && normalizeArabic(p.name).includes(normalizeArabic(query)))
     
     return (
             <main>
@@ -18,6 +21,10 @@ function App() {
             value={query}
             onChange={e => setQuery(e.target.value)}
             />
+            <select aria-label="الفئة" value={category} onChange={e => setCategory(e.target.value)}>
+              <option value="">كل الفئات</option>
+            {categories.map(c => <option key={c} value={c}>{c}</option>)}
+            </select>
             <section>
             {visible.map(p => (
                                <ProductCard key={p.id} product={p} numerals="arab" />
